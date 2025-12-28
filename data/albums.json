@@ -1,0 +1,834 @@
+[
+    {
+        "id": "1",
+        "title": "Soulful Nights",
+        "year": 2018,
+        "singers": [
+            "Sonu Nigam",
+            "Shreya Ghoshal"
+        ]
+    },
+    {
+        "id": "2",
+        "title": "Bollywood Beats",
+        "year": 2020,
+        "singers": [
+            "Arijit Singh",
+            "Neha Kakkar"
+        ]
+    },
+    {
+        "id": "3",
+        "title": "Romantic Classics",
+        "year": 2015,
+        "singers": [
+            "Rahat Fateh Ali Khan"
+        ]
+    },
+    {
+        "id": "4",
+        "title": "Monsoon Melodies",
+        "year": 2017,
+        "singers": [
+            "Arijit Singh",
+            "Alka Yagnik"
+        ]
+    },
+    {
+        "id": "5",
+        "title": "Golden Era Hits",
+        "year": 1998,
+        "singers": [
+            "Kumar Sanu",
+            "Udit Narayan"
+        ]
+    },
+    {
+        "id": "6",
+        "title": "Indie Vibes",
+        "year": 2021,
+        "singers": [
+            "Prateek Kuhad"
+        ]
+    },
+    {
+        "id": "7",
+        "title": "Sufi Soul",
+        "year": 2016,
+        "singers": [
+            "Kailash Kher",
+            "Rahat Fateh Ali Khan"
+        ]
+    },
+    {
+        "id": "8",
+        "title": "Dance Nation",
+        "year": 2022,
+        "singers": [
+            "Badshah",
+            "Neha Kakkar"
+        ]
+    },
+    {
+        "id": "9",
+        "title": "Acoustic Love",
+        "year": 2019,
+        "singers": [
+            "Armaan Malik"
+        ]
+    },
+    {
+        "id": "10",
+        "title": "Retro Revival",
+        "year": 1995,
+        "singers": [
+            "Lata Mangeshkar",
+            "Kishore Kumar"
+        ]
+    },
+    {
+        "id": "11",
+        "title": "Late Night Jazz",
+        "year": 2014,
+        "singers": [
+            "Amit Trivedi"
+        ]
+    },
+    {
+        "id": "12",
+        "title": "Road Trip Anthems",
+        "year": 2020,
+        "singers": [
+            "Lucky Ali"
+        ]
+    },
+    {
+        "id": "13",
+        "title": "Peaceful Mornings",
+        "year": 2013,
+        "singers": [
+            "Shankar Mahadevan"
+        ]
+    },
+    {
+        "id": "14",
+        "title": "Heartbreak Hotel",
+        "year": 2018,
+        "singers": [
+            "Arijit Singh"
+        ]
+    },
+    {
+        "id": "15",
+        "title": "Festival Fever",
+        "year": 2023,
+        "singers": [
+            "Jubin Nautiyal",
+            "Tulsi Kumar"
+        ]
+    },
+    {
+        "id": "16",
+        "title": "Unplugged Sessions",
+        "year": 2016,
+        "singers": [
+            "Atif Aslam"
+        ]
+    },
+    {
+        "id": "17",
+        "title": "Coffeehouse Tunes",
+        "year": 2019,
+        "singers": [
+            "Anuv Jain"
+        ]
+    },
+    {
+        "id": "18",
+        "title": "Morning Ragas",
+        "year": 2008,
+        "singers": [
+            "Pandit Bhimsen Joshi"
+        ]
+    },
+    {
+        "id": "19",
+        "title": "Power Pop India",
+        "year": 2021,
+        "singers": [
+            "King"
+        ]
+    },
+    {
+        "id": "20",
+        "title": "Melody Queen",
+        "year": 2002,
+        "singers": [
+            "Alka Yagnik"
+        ]
+    },
+    {
+        "id": "21",
+        "title": "Timeless Love",
+        "year": 2005,
+        "singers": [
+            "Udit Narayan",
+            "Alka Yagnik"
+        ]
+    },
+    {
+        "id": "22",
+        "title": "Sitar Serenity",
+        "year": 2010,
+        "singers": [
+            "Ravi Shankar"
+        ]
+    },
+    {
+        "id": "23",
+        "title": "Bollywood Ballads",
+        "year": 2014,
+        "singers": [
+            "Mohit Chauhan"
+        ]
+    },
+    {
+        "id": "24",
+        "title": "Desi Hip Hop",
+        "year": 2022,
+        "singers": [
+            "Raftaar"
+        ]
+    },
+    {
+        "id": "25",
+        "title": "Love Notes",
+        "year": 2017,
+        "singers": [
+            "Armaan Malik",
+            "Palak Muchhal"
+        ]
+    },
+    {
+        "id": "26",
+        "title": "Sad Songs Forever",
+        "year": 2016,
+        "singers": [
+            "Jubin Nautiyal"
+        ]
+    },
+    {
+        "id": "27",
+        "title": "Chillwave India",
+        "year": 2020,
+        "singers": [
+            "Nucleya"
+        ]
+    },
+    {
+        "id": "28",
+        "title": "Soulful Strings",
+        "year": 2012,
+        "singers": [
+            "Papon"
+        ]
+    },
+    {
+        "id": "29",
+        "title": "Urban Romance",
+        "year": 2021,
+        "singers": [
+            "Darshan Raval"
+        ]
+    },
+    {
+        "id": "30",
+        "title": "Rainy Day Classics",
+        "year": 2007,
+        "singers": [
+            "Jagjit Singh"
+        ]
+    },
+    {
+        "id": "31",
+        "title": "Evergreen Hits",
+        "year": 1992,
+        "singers": [
+            "Mukesh"
+        ]
+    },
+    {
+        "id": "32",
+        "title": "Soft Ghazals",
+        "year": 2009,
+        "singers": [
+            "Ghulam Ali"
+        ]
+    },
+    {
+        "id": "33",
+        "title": "Midnight Melancholy",
+        "year": 2018,
+        "singers": [
+            "Arijit Singh"
+        ]
+    },
+    {
+        "id": "34",
+        "title": "Lo-Fi Desi",
+        "year": 2022,
+        "singers": [
+            "Ritviz"
+        ]
+    },
+    {
+        "id": "35",
+        "title": "Old Is Gold",
+        "year": 1989,
+        "singers": [
+            "Mohammed Rafi"
+        ]
+    },
+    {
+        "id": "36",
+        "title": "New Age Love",
+        "year": 2023,
+        "singers": [
+            "Vishal Mishra"
+        ]
+    },
+    {
+        "id": "37",
+        "title": "Sitar & Soul",
+        "year": 2011,
+        "singers": [
+            "Anoushka Shankar"
+        ]
+    },
+    {
+        "id": "38",
+        "title": "Weekend Party",
+        "year": 2021,
+        "singers": [
+            "Guru Randhawa"
+        ]
+    },
+    {
+        "id": "39",
+        "title": "Healing Frequencies",
+        "year": 2019,
+        "singers": [
+            "A. R. Rahman"
+        ]
+    },
+    {
+        "id": "40",
+        "title": "Pure Devotion",
+        "year": 2010,
+        "singers": [
+            "Anuradha Paudwal"
+        ]
+    },
+    {
+        "id": "41",
+        "title": "90s Romance",
+        "year": 1996,
+        "singers": [
+            "Kumar Sanu"
+        ]
+    },
+    {
+        "id": "42",
+        "title": "Desert Winds",
+        "year": 2015,
+        "singers": [
+            "Mame Khan"
+        ]
+    },
+    {
+        "id": "43",
+        "title": "Echoes of Love",
+        "year": 2018,
+        "singers": [
+            "Shilpa Rao"
+        ]
+    },
+    {
+        "id": "44",
+        "title": "Dreamy Acoustic",
+        "year": 2020,
+        "singers": [
+            "When Chai Met Toast"
+        ]
+    },
+    {
+        "id": "45",
+        "title": "Pure Romance",
+        "year": 2017,
+        "singers": [
+            "Palak Muchhal"
+        ]
+    },
+    {
+        "id": "46",
+        "title": "Electronic India",
+        "year": 2022,
+        "singers": [
+            "Midival Punditz"
+        ]
+    },
+    {
+        "id": "47",
+        "title": "Heart Touching Hits",
+        "year": 2014,
+        "singers": [
+            "KK"
+        ]
+    },
+    {
+        "id": "48",
+        "title": "Spiritual Sounds",
+        "year": 2006,
+        "singers": [
+            "Pandit Jasraj"
+        ]
+    },
+    {
+        "id": "49",
+        "title": "Urban Sadness",
+        "year": 2021,
+        "singers": [
+            "Talha Anjum"
+        ]
+    },
+    {
+        "id": "50",
+        "title": "Evening Raagas",
+        "year": 2003,
+        "singers": [
+            "Hariprasad Chaurasia"
+        ]
+    },
+    {
+        "id": "51",
+        "title": "Midnight Express",
+        "year": 2019,
+        "singers": [
+            "Badshah",
+            "Aastha Gill"
+        ]
+    },
+    {
+        "id": "52",
+        "title": "Velvet Voices",
+        "year": 2013,
+        "singers": [
+            "Sunidhi Chauhan"
+        ]
+    },
+    {
+        "id": "53",
+        "title": "Fusion Beats",
+        "year": 2020,
+        "singers": [
+            "Amit Trivedi",
+            "Jonita Gandhi"
+        ]
+    },
+    {
+        "id": "54",
+        "title": "Nostalgic Dreams",
+        "year": 1993,
+        "singers": [
+            "Asha Bhosle"
+        ]
+    },
+    {
+        "id": "55",
+        "title": "Summer Breeze",
+        "year": 2022,
+        "singers": [
+            "Dhvani Bhanushali"
+        ]
+    },
+    {
+        "id": "56",
+        "title": "Moonlight Serenade",
+        "year": 2015,
+        "singers": [
+            "Shreya Ghoshal"
+        ]
+    },
+    {
+        "id": "57",
+        "title": "Rock On India",
+        "year": 2018,
+        "singers": [
+            "Farhan Akhtar"
+        ]
+    },
+    {
+        "id": "58",
+        "title": "Classical Fusion",
+        "year": 2011,
+        "singers": [
+            "Zakir Hussain"
+        ]
+    },
+    {
+        "id": "59",
+        "title": "Sunset Stories",
+        "year": 2021,
+        "singers": [
+            "Ritviz",
+            "Seedhe Maut"
+        ]
+    },
+    {
+        "id": "60",
+        "title": "Vintage Vinyl",
+        "year": 1990,
+        "singers": [
+            "Kishore Kumar"
+        ]
+    },
+    {
+        "id": "61",
+        "title": "Electro Desi",
+        "year": 2023,
+        "singers": [
+            "Nucleya",
+            "Vibha Saraf"
+        ]
+    },
+    {
+        "id": "62",
+        "title": "Heartstrings",
+        "year": 2016,
+        "singers": [
+            "Atif Aslam",
+            "Shreya Ghoshal"
+        ]
+    },
+    {
+        "id": "63",
+        "title": "Punjabi Vibes",
+        "year": 2020,
+        "singers": [
+            "Diljit Dosanjh"
+        ]
+    },
+    {
+        "id": "64",
+        "title": "Qawwali Nights",
+        "year": 2008,
+        "singers": [
+            "Nusrat Fateh Ali Khan"
+        ]
+    },
+    {
+        "id": "65",
+        "title": "Indie Folk Tales",
+        "year": 2019,
+        "singers": [
+            "Prateek Kuhad",
+            "Kamakshi Khanna"
+        ]
+    },
+    {
+        "id": "66",
+        "title": "Trap Nation India",
+        "year": 2022,
+        "singers": [
+            "Raftaar",
+            "Kr$na"
+        ]
+    },
+    {
+        "id": "67",
+        "title": "Melodic Memories",
+        "year": 2004,
+        "singers": [
+            "Sonu Nigam"
+        ]
+    },
+    {
+        "id": "68",
+        "title": "Ambient India",
+        "year": 2021,
+        "singers": [
+            "Karsh Kale"
+        ]
+    },
+    {
+        "id": "69",
+        "title": "Bhangra Beats",
+        "year": 2017,
+        "singers": [
+            "Guru Randhawa",
+            "Neha Kakkar"
+        ]
+    },
+    {
+        "id": "70",
+        "title": "Chill Hop Desi",
+        "year": 2023,
+        "singers": [
+            "Ritviz"
+        ]
+    },
+    {
+        "id": "71",
+        "title": "Eternal Echoes",
+        "year": 1997,
+        "singers": [
+            "Lata Mangeshkar"
+        ]
+    },
+    {
+        "id": "72",
+        "title": "Synth Wave India",
+        "year": 2020,
+        "singers": [
+            "Lifafa"
+        ]
+    },
+    {
+        "id": "73",
+        "title": "Love Ballads",
+        "year": 2014,
+        "singers": [
+            "Arijit Singh",
+            "Shreya Ghoshal"
+        ]
+    },
+    {
+        "id": "74",
+        "title": "Tabla Rhythms",
+        "year": 2009,
+        "singers": [
+            "Zakir Hussain"
+        ]
+    },
+    {
+        "id": "75",
+        "title": "Modern Classics",
+        "year": 2018,
+        "singers": [
+            "Vishal-Shekhar"
+        ]
+    },
+    {
+        "id": "76",
+        "title": "Rap Revolution",
+        "year": 2021,
+        "singers": [
+            "Divine",
+            "Naezy"
+        ]
+    },
+    {
+        "id": "77",
+        "title": "Peaceful Piano",
+        "year": 2016,
+        "singers": [
+            "Salim-Sulaiman"
+        ]
+    },
+    {
+        "id": "78",
+        "title": "Desi Trap",
+        "year": 2022,
+        "singers": [
+            "Emiway Bantai"
+        ]
+    },
+    {
+        "id": "79",
+        "title": "Ghazal Nights",
+        "year": 2007,
+        "singers": [
+            "Pankaj Udhas"
+        ]
+    },
+    {
+        "id": "80",
+        "title": "Indie Rock India",
+        "year": 2019,
+        "singers": [
+            "The Local Train"
+        ]
+    },
+    {
+        "id": "81",
+        "title": "Devotional Bliss",
+        "year": 2012,
+        "singers": [
+            "Anup Jalota"
+        ]
+    },
+    {
+        "id": "82",
+        "title": "Pop Sensation",
+        "year": 2023,
+        "singers": [
+            "Armaan Malik",
+            "Tulsi Kumar"
+        ]
+    },
+    {
+        "id": "83",
+        "title": "Retro Remix",
+        "year": 2015,
+        "singers": [
+            "DJ Chetas"
+        ]
+    },
+    {
+        "id": "84",
+        "title": "Sufi Strings",
+        "year": 2010,
+        "singers": [
+            "Kailash Kher"
+        ]
+    },
+    {
+        "id": "85",
+        "title": "Acoustic Sessions",
+        "year": 2020,
+        "singers": [
+            "Papon",
+            "Shilpa Rao"
+        ]
+    },
+    {
+        "id": "86",
+        "title": "Bollywood Remix",
+        "year": 2021,
+        "singers": [
+            "DJ Shadow Dubai"
+        ]
+    },
+    {
+        "id": "87",
+        "title": "Classical Ragas",
+        "year": 2005,
+        "singers": [
+            "Pandit Ravi Shankar"
+        ]
+    },
+    {
+        "id": "88",
+        "title": "Urban Legends",
+        "year": 2022,
+        "singers": [
+            "King",
+            "Badshah"
+        ]
+    },
+    {
+        "id": "89",
+        "title": "Romantic Rain",
+        "year": 2017,
+        "singers": [
+            "Mohit Chauhan",
+            "Neeti Mohan"
+        ]
+    },
+    {
+        "id": "90",
+        "title": "Jazz Cafe India",
+        "year": 2019,
+        "singers": [
+            "Louiz Banks"
+        ]
+    },
+    {
+        "id": "91",
+        "title": "Festival Anthems",
+        "year": 2023,
+        "singers": [
+            "Badshah",
+            "Guru Randhawa"
+        ]
+    },
+    {
+        "id": "92",
+        "title": "Soulful Sufi",
+        "year": 2013,
+        "singers": [
+            "Rahat Fateh Ali Khan",
+            "Shreya Ghoshal"
+        ]
+    },
+    {
+        "id": "93",
+        "title": "Indie Electronica",
+        "year": 2020,
+        "singers": [
+            "Sandunes"
+        ]
+    },
+    {
+        "id": "94",
+        "title": "Vintage Romance",
+        "year": 1994,
+        "singers": [
+            "Kumar Sanu",
+            "Alka Yagnik"
+        ]
+    },
+    {
+        "id": "95",
+        "title": "Chill Vibes Only",
+        "year": 2021,
+        "singers": [
+            "Anuv Jain",
+            "Zaeden"
+        ]
+    },
+    {
+        "id": "96",
+        "title": "Desi EDM",
+        "year": 2022,
+        "singers": [
+            "KSHMR"
+        ]
+    },
+    {
+        "id": "97",
+        "title": "Melodious Mornings",
+        "year": 2016,
+        "singers": [
+            "Shankar Mahadevan",
+            "Shreya Ghoshal"
+        ]
+    },
+    {
+        "id": "98",
+        "title": "Hip Hop Hustle",
+        "year": 2023,
+        "singers": [
+            "Ikka",
+            "Raftaar"
+        ]
+    },
+    {
+        "id": "99",
+        "title": "Timeless Treasures",
+        "year": 2001,
+        "singers": [
+            "Udit Narayan",
+            "Kavita Krishnamurthy"
+        ]
+    },
+    {
+        "id": "100",
+        "title": "Future Sounds",
+        "year": 2024,
+        "singers": [
+            "Ritviz",
+            "Nucleya"
+        ]
+    }
+]
